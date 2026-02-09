@@ -1,0 +1,60 @@
+search:
+  terms:
+    # Generic terms that cover companies of all sizes
+    - "software engineer new grad"
+    - "software engineer entry level"
+    - "junior software engineer"
+    - "software developer entry level"
+    - "new grad software"
+    - "entry level developer"
+    # Big tech specific
+    - "SDE new grad"
+  locations:
+    - "United States"
+    - "Remote"
+  results_wanted: 100
+
+sources:
+  # --- Job boards (covers all company sizes) ---
+  jobspy:
+    enabled: true
+    sites:
+      - "indeed"
+      - "linkedin"
+      - "glassdoor"
+      - "google"
+
+  # --- Big tech company career sites ---
+  amazon:
+    enabled: true
+  microsoft:
+    enabled: true
+  apple:
+    enabled: true
+  google_careers:
+    enabled: true
+  meta:
+    enabled: true
+
+  # --- Mid-size companies (ATS platforms) ---
+  lever:
+    enabled: true
+    # Override default company list if needed:
+    # companies: ["stripe", "figma", "notion"]
+  greenhouse:
+    enabled: true
+    # Override default company list if needed:
+    # companies: ["airbnb", "coinbase", "gitlab"]
+
+  # --- Startups ---
+  yc:
+    enabled: true
+  wellfound:
+    enabled: true
+
+rate_limiting:
+  default_delay_seconds: 2.0
+
+storage:
+  database_path: "data/jobs.db"
+  export_path: "data/exports/"
